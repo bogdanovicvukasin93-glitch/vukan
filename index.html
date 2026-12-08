@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-sr="Vukan Rađenović · Mačevalac · Olimpijsko srebro" data-en="Vukan Rađenović · Épée · Youth Olympic Silver">Vukan Rađenović · Mačevalac · Olimpijsko srebro</title>
+  <meta name="description" content="Vukan Rađenović, srpski mačevalac u disciplini muški mač i osvajač srebra na Omladinskim olimpijskim igrama Dakar 2026. Upiti za partnerstva." data-sr="Vukan Rađenović, srpski mačevalac u disciplini muški mač i osvajač srebra na Omladinskim olimpijskim igrama Dakar 2026. Upiti za partnerstva." data-en="Vukan Rađenović, Serbian épée fencer and Youth Olympic silver medalist, Dakar 2026. Partnership inquiries.">
+  <meta name="theme-color" content="#08090B">
+
+  <!-- Social sharing. When the final address is known, replace SITE_URL below and uncomment canonical + og:url (see README). -->
+  <!-- <link rel="canonical" href="SITE_URL/"> -->
+  <!-- <meta property="og:url" content="SITE_URL/"> -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vukan Rađenović">
+  <meta property="og:title" content="Vukan Rađenović · Mačevalac · Olimpijsko srebro">
+  <meta property="og:description" content="Srpski mačevalac i osvajač srebra na Omladinskim olimpijskim igrama Dakar 2026. Upiti za partnerstva.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vukan Rađenović u finalnom meču, Dakar 2026">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preload" href="fonts/bebas-neue-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Hero still: portrait crop on phones and portrait screens, full cinematic frame elsewhere (same media queries as the <picture>) -->
+  <link rel="preload" as="image" imagesrcset="assets/img/hero-portrait-600.webp 600w, assets/img/hero-portrait-1000.webp 1000w" imagesizes="(max-width: 600px) 100vw, 62vh" media="(max-width: 600px), (max-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="preload" as="image" imagesrcset="assets/img/hero-poster-1280.webp 1280w, assets/img/hero-poster-1920.webp 1920w" imagesizes="100vw" media="(min-width: 601px) and (min-aspect-ratio: 1001/1000)" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Skip the intro on repeat visits in the same session -->
+  <script>try { if (sessionStorage.getItem('introSeen')) document.documentElement.classList.add('no-intro'); } catch (e) {}</script>
+  <noscript><style>.intro { display: none; }</style></noscript>
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro__mark">
+      <img class="intro__lines" src="assets/img/logo-glow.webp" width="801" height="552" alt="">
+      <img class="intro__base" src="assets/img/logo-base.webp" width="801" height="552" alt="">
+    </div>
+  </div>
+
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#home" aria-label="Vukan Rađenović, početna" data-aria-sr="Vukan Rađenović, početna" data-aria-en="Vukan Rađenović, home">
+      <span class="logo__mark"><img class="logo__base" src="assets/img/logo-base.webp" width="801" height="552" alt=""><img class="logo__glow" src="assets/img/logo-glow.webp" width="801" height="552" alt=""></span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Glavna navigacija">
+      <a href="#about" data-sr="O meni" data-en="About">O meni</a>
+      <a href="#achievements" data-sr="Rezultati" data-en="Results">Rezultati</a>
+      <a href="#journey" data-sr="Put" data-en="Journey">Put</a>
+      <a href="#partnerships" data-sr="Partnerstva" data-en="Partnerships">Partnerstva</a>
+      <a href="#contact" data-sr="Kontakt" data-en="Contact">Kontakt</a>
+    </nav>
+    <div class="nav__right">
+      <div class="lang" role="group" aria-label="Jezik / Language">
+        <button type="button" data-lang-btn="sr" aria-pressed="true" lang="sr" aria-label="Srpski">SR</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false" lang="en" aria-label="English">EN</button>
+      </div>
+      <button class="burger" id="burger" type="button" aria-label="Meni" data-aria-sr="Meni" data-aria-en="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01 HERO -->
+    <section class="hero" id="home">
+      <!-- Living portrait: the still is the poster and the fallback; the video fades in over it once it is playing (desktop and landscape tablets only, never with reduced motion) -->
+      <div class="hero__media">
+        <div class="hero__frame">
+          <picture>
+            <source media="(max-width: 600px), (max-aspect-ratio: 1/1)" srcset="assets/img/hero-portrait-600.webp 600w, assets/img/hero-portrait-1000.webp 1000w" sizes="(max-width: 600px) 100vw, 62vh" width="1013" height="1176">
+            <img class="hero__still" src="assets/img/hero-poster-1920.webp" srcset="assets/img/hero-poster-1280.webp 1280w, assets/img/hero-poster-1920.webp 1920w" sizes="100vw" width="1912" height="1080" fetchpriority="high" alt="Vukan Rađenović sa olimpijskom srebrnom medaljom, crno-beli portret" data-alt-sr="Vukan Rađenović sa olimpijskom srebrnom medaljom, crno-beli portret" data-alt-en="Vukan Rađenović with his Olympic silver medal, black and white portrait">
+          </picture>
+          <video class="hero__video" autoplay muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1" data-src-hd="assets/video/hero-1080.mp4" data-src-sd="assets/video/hero-720.mp4" data-webm-hd="assets/video/hero-1080.webm" data-webm-sd="assets/video/hero-720.webm" data-poster-sd="assets/img/hero-poster-1280.webp"></video>
+        </div>
+      </div>
+      <div class="hero__copy wrap">
+        <p class="hero__label"><span data-sr="Srpski mačevalac ·" data-en="Serbian fencer ·">Srpski mačevalac ·</span> <span class="hero__label-part" data-sr="Olimpijsko srebro u omladinskoj konkurenciji" data-en="Youth Olympic silver medalist">Olimpijsko srebro u omladinskoj konkurenciji</span></p>
+        <h1 class="display hero__title">
+          <span class="line"><span>VUKAN</span></span>
+          <span class="line"><span>RAĐENOVIĆ.</span></span>
+        </h1>
+        <div class="hero__foot">
+          <p class="hero__tag" data-sr="PRECIZNOST JE SVE." data-en="PRECISION IS EVERYTHING.">PRECIZNOST JE SVE.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--solid" href="#about" data-sr="PRATI MOJ PUT" data-en="DISCOVER MY JOURNEY">PRATI MOJ PUT</a>
+            <a class="btn" href="#contact" data-sr="POSTANI PARTNER" data-en="BECOME A PARTNER">POSTANI PARTNER</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 MANIFESTO -->
+    <section class="manifesto section" id="values">
+      <div class="wrap manifesto__grid">
+        <figure class="manifesto__media">
+          <img src="assets/img/manifesto-mask-900.webp" srcset="assets/img/manifesto-mask-600.webp 600w, assets/img/manifesto-mask-900.webp 900w, assets/img/manifesto-mask-1260.webp 1260w" sizes="(max-width: 900px) 100vw, 55vw" width="1260" height="1516" loading="lazy" decoding="async" alt="Mačevalačka maska u crno-belom, iz profila" data-alt-sr="Mačevalačka maska u crno-belom, iz profila" data-alt-en="A fencing mask in black and white, in profile">
+        </figure>
+        <div class="manifesto__copy">
+          <h2 class="display manifesto__title" data-sr="VIŠE OD MEDALJE." data-en="MORE THAN A MEDAL.">VIŠE OD MEDALJE.</h2>
+          <p class="manifesto__text" data-sr="Svako postignuće počinje odlukom da se ide dalje. Za Vukana mačevanje je više od sporta. To je posvećenost preciznosti, disciplini, stalnom napretku i težnji ka izvrsnosti." data-en="Every achievement begins with a decision to push further. For Vukan, fencing represents more than a sport. It is a commitment to precision, discipline, continuous improvement, and the pursuit of excellence.">Svako postignuće počinje odlukom da se ide dalje. Za Vukana mačevanje je više od sporta. To je posvećenost preciznosti, disciplini, stalnom napretku i težnji ka izvrsnosti.</p>
+          <ul class="words">
+            <li class="display word" data-sr="DISCIPLINA" data-en="DISCIPLINE">DISCIPLINA</li>
+            <li class="display word" data-sr="PRECIZNOST" data-en="PRECISION">PRECIZNOST</li>
+            <li class="display word" data-sr="AMBICIJA" data-en="AMBITION">AMBICIJA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 ABOUT -->
+    <section class="about section" id="about">
+      <div class="wrap about__grid">
+        <div class="about__text">
+          <p class="label" data-sr="O meni" data-en="About">O meni</p>
+          <h2 class="display about__title" data-sr="LIČNOST IZA MASKE." data-en="THE PERSON BEHIND THE MASK.">LIČNOST IZA MASKE.</h2>
+          <p class="lede" data-sr="Rođen u Beogradu 2009. godine, Vukan se sa deset godina preselio u Kanadu. Mač je prvi put uzeo u Torontu i nikada ga nije ispustio. Danas trenira u dva kluba na dva kontinenta: Big Bear Fencing u Torontu i Crvena zvezda u Beogradu." data-en="Born in Belgrade in 2009, Vukan moved to Canada at ten. He picked up a blade in Toronto and never put it down. Today he trains in two clubs on two continents: Big Bear Fencing in Toronto and Crvena Zvezda in Belgrade.">Rođen u Beogradu 2009. godine, Vukan se sa deset godina preselio u Kanadu. Mač je prvi put uzeo u Torontu i nikada ga nije ispustio. Danas trenira u dva kluba na dva kontinenta: Big Bear Fencing u Torontu i Crvena zvezda u Beogradu.</p>
+          <p data-sr="Sve što ima zaradio je sam, od čišćenja snega do letnjih poslova na građevinskim gradilištima. U školi je đak sa odličnim uspehom i priprema se za studije inženjerstva. Na borilištu je olimpijski osvajač srebra u omladinskoj konkurenciji." data-en="He has worked for everything he has, from shoveling snow to summers on construction sites. In the classroom he is an honours student preparing for a degree in engineering. On the strip, he is a Youth Olympic silver medalist.">Sve što ima zaradio je sam, od čišćenja snega do letnjih poslova na građevinskim gradilištima. U školi je đak sa odličnim uspehom i priprema se za studije inženjerstva. Na borilištu je olimpijski osvajač srebra u omladinskoj konkurenciji.</p>
+          <p class="pull" data-sr="Dve zemlje, dva kluba, jedan cilj." data-en="Two countries, two clubs, one goal.">Dve zemlje, dva kluba, jedan cilj.</p>
+          <!-- TODO (klijent): pasus o motivaciji i dugoročnim ciljevima, Vukanovim rečima. Dodati ovde kao <p data-sr="…" data-en="…">…</p> -->
+        </div>
+        <figure class="about__figure">
+          <div class="clip">
+            <img src="assets/img/about-dakar-1200.webp" srcset="assets/img/about-dakar-800.webp 800w, assets/img/about-dakar-1200.webp 1200w, assets/img/about-dakar-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 55vw" width="1600" height="1063" loading="lazy" decoding="async" alt="Vukan sedi na borilištu zatvorenih očiju pre meča, sa maskom i mačem pored sebe, Dakar 2026" data-alt-sr="Vukan sedi na borilištu zatvorenih očiju pre meča, sa maskom i mačem pored sebe, Dakar 2026" data-alt-en="Vukan sitting on the piste with his eyes closed before a bout, mask and épée beside him, Dakar 2026">
+          </div>
+          <figcaption class="cap-line">Vukan Rađenović · Dakar 2026</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 04 ACHIEVEMENTS -->
+    <section class="achievements section" id="achievements">
+      <div class="wrap">
+        <p class="label" data-sr="Rezultati" data-en="Results">Rezultati</p>
+        <h2 class="display mono" data-sr="ODLUČUJUĆI TRENUTAK." data-en="A DEFINING MOMENT.">ODLUČUJUĆI TRENUTAK.</h2>
+        <div class="medal">
+          <p class="medal__meta" data-sr="Srebrna medalja · Omladinske olimpijske igre · Dakar 2026" data-en="Silver medal · Youth Olympic Games · Dakar 2026">Srebrna medalja · Omladinske olimpijske igre · Dakar 2026</p>
+          <p class="display medal__word" data-sr="SREBRO" data-en="SILVER">SREBRO</p>
+        </div>
+        <figure class="final-shot">
+          <figcaption class="final-shot__cap" data-sr="Finale · muški mač, pojedinačno · Omladinske olimpijske igre, Dakar 2026" data-en="Final · men's individual épée · Youth Olympic Games, Dakar 2026">Finale · muški mač, pojedinačno · Omladinske olimpijske igre, Dakar 2026</figcaption>
+          <div class="final-shot__frame photo-reveal">
+            <img src="assets/img/results-final-1280.webp" srcset="assets/img/results-final-800.webp 800w, assets/img/results-final-1280.webp 1280w, assets/img/results-final-2048.webp 2048w" sizes="(max-width: 900px) 100vw, 66vw" width="2048" height="1360" loading="lazy" decoding="async" alt="Vukan Rađenović i Simon Šan u finalu muškog mača na Omladinskim olimpijskim igrama u Dakru, semafor u pozadini" data-alt-sr="Vukan Rađenović i Simon Šan u finalu muškog mača na Omladinskim olimpijskim igrama u Dakru, semafor u pozadini" data-alt-en="Vukan Rađenović and Simon Shan in the men's épée final at the Youth Olympic Games in Dakar, scoreboard behind them">
+          </div>
+        </figure>
+        <ul class="ledger">
+          <li><span class="display ledger__title" data-sr="Srpski kadetski prvak" data-en="Serbian Cadet Champion">Srpski kadetski prvak</span></li>
+          <li><span class="display ledger__title" data-sr="Kanadski kadetski viceprvak" data-en="Canadian Cadet Vice-Champion">Kanadski kadetski viceprvak</span></li>
+          <li><span class="display ledger__title" data-sr="Kadetski prvak Ontarija" data-en="Ontario Cadet Champion">Kadetski prvak Ontarija</span></li>
+          <li><span class="display ledger__title" data-sr="8. mesto · Seniorsko prvenstvo Kanade, Kvebek 2026" data-en="8th · Canadian Senior Nationals, Québec City 2026">8. mesto · Seniorsko prvenstvo Kanade, Kvebek 2026</span><span class="ledger__meta" data-sr="Muški mač, seniori" data-en="Senior Men's Épée">Muški mač, seniori</span></li>
+          <li><span class="display ledger__title" data-sr="Seniorski ekipni prvak Srbije sa Crvenom zvezdom, 2024/25" data-en="Serbian Senior Team Champion with Crvena Zvezda, 2024/25">Seniorski ekipni prvak Srbije sa Crvenom zvezdom, 2024/25</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 05 JOURNEY -->
+    <section class="journey section" id="journey">
+      <div class="wrap">
+        <div class="journey__head">
+          <p class="label" data-sr="Put" data-en="Journey">Put</p>
+          <h2 class="display mono" data-sr="USPEH SE GRADI U TIŠINI." data-en="SUCCESS IS BUILT IN SILENCE.">USPEH SE GRADI U TIŠINI.</h2>
+        </div>
+        <div class="mosaic">
+          <button class="tile t4" type="button" data-full="assets/img/gallery/bout-switzerland-1100.webp" data-caption-sr="Meč protiv Švajcarske" data-caption-en="Bout vs Switzerland"><span class="tile__in"><img src="assets/img/gallery/bout-switzerland-1100.webp" srcset="assets/img/gallery/bout-switzerland-600.webp 600w, assets/img/gallery/bout-switzerland-1100.webp 1100w" sizes="(max-width: 600px) 100vw, (max-width: 900px) 100vw, 62vw" width="1100" height="729" loading="lazy" decoding="async" alt="Vukan u meču protiv Švajcarca Hira na Omladinskim olimpijskim igrama u Dakru" data-alt-sr="Vukan u meču protiv Švajcarca Hira na Omladinskim olimpijskim igrama u Dakru" data-alt-en="Vukan in a bout against Heer of Switzerland at the Youth Olympic Games in Dakar"></span><span class="tile__cap" data-sr="Meč protiv Švajcarske" data-en="Bout vs Switzerland">Meč protiv Švajcarske</span></button>
+          <button class="tile t7" type="button" data-full="assets/img/gallery/corridor-1200.webp" data-caption-sr="Sa reprezentacijom Srbije" data-caption-en="With Team Serbia"><span class="tile__in"><img src="assets/img/gallery/corridor-600.webp" srcset="assets/img/gallery/corridor-600.webp 600w, assets/img/gallery/corridor-1200.webp 1200w" sizes="(max-width: 600px) 100vw, (max-width: 900px) 33vw, 34vw" width="600" height="804" loading="lazy" decoding="async" alt="Rađenović, Milinković i Mihailović u dresovima Srbije odlaze niz hodnik dvorane" data-alt-sr="Rađenović, Milinković i Mihailović u dresovima Srbije odlaze niz hodnik dvorane" data-alt-en="Rađenović, Milinković and Mihailović in Serbia jackets walking down the hall corridor"></span><span class="tile__cap" data-sr="Sa reprezentacijom Srbije" data-en="With Team Serbia">Sa reprezentacijom Srbije</span></button>
+          <button class="tile t3" type="button" data-full="assets/img/gallery/podium-1600.webp" data-caption-sr="Na postolju" data-caption-en="On the podium"><span class="tile__in"><img src="assets/img/gallery/podium-800.webp" srcset="assets/img/gallery/podium-800.webp 800w, assets/img/gallery/podium-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 900px) 66vw, 44vw" width="800" height="533" loading="lazy" decoding="async" alt="Vukan na postolju sa ostalim osvajačima medalja" data-alt-sr="Vukan na postolju sa ostalim osvajačima medalja" data-alt-en="Vukan on the podium with the medalists"></span><span class="tile__cap" data-sr="Na postolju" data-en="On the podium">Na postolju</span></button>
+          <button class="tile t2" type="button" data-full="assets/img/gallery/bout-romania-1600.webp" data-caption-sr="Meč protiv Rumunije" data-caption-en="Bout vs Romania"><span class="tile__in"><img src="assets/img/gallery/bout-romania-800.webp" srcset="assets/img/gallery/bout-romania-800.webp 800w, assets/img/gallery/bout-romania-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 900px) 100vw, 54vw" width="800" height="533" loading="lazy" decoding="async" alt="Vukan u meču protiv Rumunije" data-alt-sr="Vukan u meču protiv Rumunije" data-alt-en="Vukan in a bout against Romania"></span><span class="tile__cap" data-sr="Meč protiv Rumunije" data-en="Bout vs Romania">Meč protiv Rumunije</span></button>
+          <button class="tile t6" type="button" data-full="assets/img/gallery/flag-1200.webp" data-caption-sr="Srebro, sa zastavom" data-caption-en="Silver, with the flag"><span class="tile__in"><img src="assets/img/gallery/flag-600.webp" srcset="assets/img/gallery/flag-600.webp 600w, assets/img/gallery/flag-1200.webp 1200w" sizes="(max-width: 600px) 100vw, (max-width: 900px) 33vw, 34vw" width="600" height="800" loading="lazy" decoding="async" alt="Vukan sa srpskom zastavom i srebrnom medaljom" data-alt-sr="Vukan sa srpskom zastavom i srebrnom medaljom" data-alt-en="Vukan with the Serbian flag and silver medal"></span><span class="tile__cap" data-sr="Srebro, sa zastavom" data-en="Silver, with the flag">Srebro, sa zastavom</span></button>
+          <button class="tile t5" type="button" data-full="assets/img/gallery/podium-selfie-1600.webp" data-caption-sr="Zajednički selfi osvajača medalja" data-caption-en="The medalists' selfie"><span class="tile__in"><img src="assets/img/gallery/podium-selfie-800.webp" srcset="assets/img/gallery/podium-selfie-800.webp 800w, assets/img/gallery/podium-selfie-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 900px) 66vw, 62vw" width="1600" height="1066" loading="lazy" decoding="async" alt="Vukan Rađenović sa osvajačima zlatne i bronzane medalje pravi zajednički selfi na postolju u Dakru" data-alt-sr="Vukan Rađenović sa osvajačima zlatne i bronzane medalje pravi zajednički selfi na postolju u Dakru" data-alt-en="Vukan Rađenović taking a selfie on the podium with the gold and bronze medalists in Dakar"></span><span class="tile__cap" data-sr="Zajednički selfi osvajača medalja" data-en="The medalists' selfie">Zajednički selfi osvajača medalja</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 PARTNERSHIPS -->
+    <section class="partners section" id="partnerships">
+      <div class="wrap partners__grid">
+        <div class="partners__head">
+          <p class="label" data-sr="Partnerstva" data-en="Partnerships">Partnerstva</p>
+          <h2 class="display mono" data-sr="BUDITE DEO NOVOG POGLAVLJA." data-en="BE PART OF THE NEXT CHAPTER.">BUDITE DEO NOVOG POGLAVLJA.</h2>
+          <p class="lede" data-sr="Veliki uspesi se nikada ne grade sami. Vukan traži partnere koji veruju u ambiciju, disciplinu i snagu podrške sledećoj generaciji sportske izvrsnosti." data-en="Great achievements are never built alone. Vukan is looking for partners who believe in ambition, discipline, and the power of supporting the next generation of sporting excellence.">Veliki uspesi se nikada ne grade sami. Vukan traži partnere koji veruju u ambiciju, disciplinu i snagu podrške sledećoj generaciji sportske izvrsnosti.</p>
+          <a class="btn btn--solid" href="#contact" data-sr="POSTANI PARTNER →" data-en="BECOME A PARTNER →">POSTANI PARTNER →</a>
+        </div>
+        <div class="partners__body">
+          <figure class="partners__photo photo-reveal">
+            <img src="assets/img/partners-team-1200.webp" srcset="assets/img/partners-team-800.webp 800w, assets/img/partners-team-1200.webp 1200w, assets/img/partners-team-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 52vw" width="2336" height="1744" loading="lazy" decoding="async" alt="Vukan Rađenović u zagrljaju sa saigračima iz reprezentacije Srbije" data-alt-sr="Vukan Rađenović u zagrljaju sa saigračima iz reprezentacije Srbije" data-alt-en="Vukan Rađenović embracing his Serbia teammates">
+          </figure>
+          <div class="tiers">
+            <article class="tier">
+              <h3 class="display tier__title" data-sr="FINANSIJSKA PODRŠKA" data-en="FINANCIAL SUPPORT">FINANSIJSKA PODRŠKA</h3>
+              <p data-sr="Treninzi, učešće na takmičenjima, međunarodna putovanja i stručno usavršavanje." data-en="Training, competition participation, international travel, and professional development.">Treninzi, učešće na takmičenjima, međunarodna putovanja i stručno usavršavanje.</p>
+            </article>
+            <article class="tier">
+              <h3 class="display tier__title" data-sr="PARTNERI ZA OPREMU" data-en="EQUIPMENT PARTNERS">PARTNERI ZA OPREMU</h3>
+              <p data-sr="Oprema za mačevanje, sportska odeća, tehnička oprema i trenažni resursi." data-en="Fencing equipment, sportswear, technical equipment, and training resources.">Oprema za mačevanje, sportska odeća, tehnička oprema i trenažni resursi.</p>
+            </article>
+            <article class="tier">
+              <h3 class="display tier__title" data-sr="BRENDIRANA PARTNERSTVA" data-en="BRAND PARTNERSHIPS">BRENDIRANA PARTNERSTVA</h3>
+              <p data-sr="Vidljivost brenda, digitalna promocija, saradnja na društvenim mrežama, sponzorisani sadržaj i učešće u kampanjama." data-en="Brand visibility, digital promotion, social media collaboration, sponsored content, and campaign participation.">Vidljivost brenda, digitalna promocija, saradnja na društvenim mrežama, sponzorisani sadržaj i učešće u kampanjama.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 CONTACT -->
+    <section class="contact section" id="contact">
+      <div class="wrap contact__grid">
+        <div class="contact__intro">
+          <p class="label" data-sr="Kontakt" data-en="Contact">Kontakt</p>
+          <h2 class="display mono" data-sr="GRADIMO BUDUĆNOST." data-en="LET'S BUILD THE FUTURE.">GRADIMO BUDUĆNOST.</h2>
+          <p class="lede" data-sr="Svakom velikom putu potrebni su ljudi koji veruju u njegov potencijal." data-en="Every great journey needs people who believe in its potential.">Svakom velikom putu potrebni su ljudi koji veruju u njegov potencijal.</p>
+          <p class="small" data-sr="Upite obrađuje Vukanov roditelj ili ovlašćeni predstavnik." data-en="Inquiries are handled by Vukan's parent or authorized representative.">Upite obrađuje Vukanov roditelj ili ovlašćeni predstavnik.</p>
+          <!-- Email is filled in from CONFIG.email in js/main.js and stays hidden until it is set -->
+          <p class="small" id="contactEmail" hidden><a href="#"></a></p>
+        </div>
+        <form class="form" id="partnerForm" novalidate method="POST">
+          <div class="field">
+            <label for="f-company" data-sr="Naziv kompanije" data-en="Company name">Naziv kompanije</label>
+            <input id="f-company" name="company" type="text" required autocomplete="organization" aria-describedby="e-company">
+            <small class="err" id="e-company" data-err="company"></small>
+          </div>
+          <div class="field">
+            <label for="f-name" data-sr="Kontakt osoba" data-en="Contact person">Kontakt osoba</label>
+            <input id="f-name" name="name" type="text" required autocomplete="name" aria-describedby="e-name">
+            <small class="err" id="e-name" data-err="name"></small>
+          </div>
+          <div class="field">
+            <label for="f-email" data-sr="Poslovni mejl" data-en="Business email">Poslovni mejl</label>
+            <input id="f-email" name="email" type="email" required autocomplete="email" aria-describedby="e-email">
+            <small class="err" id="e-email" data-err="email"></small>
+          </div>
+          <div class="field">
+            <label for="f-type" data-sr="Vrsta partnerstva" data-en="Partnership type">Vrsta partnerstva</label>
+            <select id="f-type" name="type" required aria-describedby="e-type">
+              <option value="" data-sr="Izaberite" data-en="Choose one">Izaberite</option>
+              <option value="financial" data-sr="Finansijska podrška" data-en="Financial support">Finansijska podrška</option>
+              <option value="equipment" data-sr="Partner za opremu" data-en="Equipment partner">Partner za opremu</option>
+              <option value="brand" data-sr="Brendirano partnerstvo" data-en="Brand partnership">Brendirano partnerstvo</option>
+            </select>
+            <small class="err" id="e-type" data-err="type"></small>
+          </div>
+          <div class="field">
+            <label for="f-msg" data-sr="Poruka" data-en="Message">Poruka</label>
+            <textarea id="f-msg" name="message" rows="4" required aria-describedby="e-message"></textarea>
+            <small class="err" id="e-message" data-err="message"></small>
+          </div>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="form__foot">
+            <button class="btn btn--solid" type="submit" data-sr="POŠALJI UPIT ZA PARTNERSTVO" data-en="SEND PARTNERSHIP INQUIRY">POŠALJI UPIT ZA PARTNERSTVO</button>
+            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <span class="display footer__name">VUKAN RAĐENOVIĆ</span>
+      <span class="footer__credit">Website by <a href="https://wolfloweb.com/" target="_blank" rel="noopener">Wolflow</a></span>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Galerija" data-aria-sr="Galerija" data-aria-en="Gallery">
+    <button class="lightbox__close" type="button" aria-label="Zatvori" data-aria-sr="Zatvori" data-aria-en="Close" data-lb="close"><span aria-hidden="true">×</span></button>
+    <figure>
+      <img id="lbImg" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Prethodna" data-aria-sr="Prethodna" data-aria-en="Previous" data-lb="prev"><span aria-hidden="true">←</span></button>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Sledeća" data-aria-sr="Sledeća" data-aria-en="Next" data-lb="next"><span aria-hidden="true">→</span></button>
+  </dialog>
+</body>
+</html>
