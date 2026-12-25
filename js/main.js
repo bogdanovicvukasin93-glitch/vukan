@@ -3,7 +3,9 @@ const CONFIG = {
   // Formspree endpoint, e.g. "https://formspree.io/f/abcdwxyz". Empty = form shows a friendly "not available" message.
   formEndpoint: '',
   // Official contact email. Empty = the email line stays hidden.
-  email: ''
+  email: 'predrag.radjenovic@gmail.com',
+  // Two-page PDF deck, e.g. 'assets/Vukan-Radjenovic-prezentacija.pdf'. Empty = the download button stays hidden.
+  brochure: ''
 };
 
 (() => {
@@ -175,6 +177,9 @@ const CONFIG = {
     a.textContent = CONFIG.email;
     p.hidden = false;
   }
+
+  /* Brochure button (hidden until CONFIG.brochure is set) */
+  if (CONFIG.brochure) { const b = $('#brochureLink'); b.href = CONFIG.brochure; b.hidden = false; }
 
   /* Motion: GSAP + ScrollTrigger (content stays visible and static if the scripts fail to load) */
   const startMotion = () => {
