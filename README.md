@@ -50,7 +50,7 @@ If the video does not play, open DevTools → Console and look for lines startin
 The video's black was lifted to the page colour (#08090B) at encode time so the frame has no visible edge. To replace the video, re-encode with the same lift:
 
 ```
-ffmpeg -i new.mp4 -vf "colorlevels=romin=0.03137:gomin=0.03529:bomin=0.04314,format=yuv420p" -c:v libx264 -profile:v high -preset veryslow -crf 19 -an -movflags +faststart assets/video/hero-color-1080.mp4
+ffmpeg -i new.mp4 -vf "colorlevels=romin=0.03137:gomin=0.03529:bomin=0.04314,format=yuv420p" -c:v libx264 -profile:v high -preset veryslow -crf 19 -an -movflags +faststart assets/video/hero-live-1080.mp4
 ```
 
 Regenerate `hero-color-*.webp` (frame 0) and `hero-color-portrait-*.webp` from the same footage so the still and the first frame match.
